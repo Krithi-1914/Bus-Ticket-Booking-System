@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Ticket Booking System</title>
+</head>
+<body>
+
+<h2>Bus Ticket Booking System</h2>
+
+<br>
+
+<form action="addBusBooking.jsp" method="get">
+    <input type="submit" value="Add Bus Ticket Booking">
+</form>
+
+<br><br>
+
+<form action="viewBusBooking.jsp" method="get">
+    <input type="submit" value="View Bus Ticket Booking">
+</form>
+
+<br><br>
+
+<form action="MainServlet" method="post">
+    <input type="hidden" name="operation" value="viewAllRecords">
+    <input type="submit" value="View All Bus Bookings">
+</form>
+
+</body>
+</html>
